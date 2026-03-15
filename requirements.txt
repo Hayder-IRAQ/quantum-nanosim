@@ -1,0 +1,14 @@
+# Quantum Nanoelectronics Simulator — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core (required)
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# tkinter is built into Python — no install needed
+# Linux only: sudo apt-get install python3-tk
+
+# Optional
+plotly>=5.14.0     # Interactive 3D plots
+h5py>=3.8.0        # HDF5 export for large datasets
